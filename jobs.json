@@ -1,0 +1,72 @@
+{
+  "latest_jobs": [
+    {
+      "id": "ibps-rrb-14th",
+      "title": "IBPS RRB 14th Recruitment 2025",
+      "posts": "13217 Posts",
+      "url": "https://ibps.in",
+      "category": "Banking",
+      "date": "2025-09-18",
+      "status": "Apply Online",
+      "post_date": "September 18, 2025 4:49 pm",
+      "short_details": "Institute of Banking Personnel Selection (IBPS), The notification for the recruitment of RRB XIV (14) Scale-I, II, III & Office Assistant (OA) post has released on the official website. The IBPS application form has started from 01 September 2025, and candidates can apply until 21 September 2025. The minimum age is 18 Years & the maximum age is 28 – 40 years (post wise) as of September 01, 2025. Candidates must check the complete details for the IBPS RRB 14th Recruitment 2025 provided below. (Advt.No: CRP RRBs XIV)",
+      "important_dates": [
+        "Online Apply Start Date: 01 September 2025",
+        "Online Apply Last Date: 21 September 2025",
+        "Pay Exam Fee Last Date: 21 September 2025",
+        "PET Admit Card: November 2025",
+        "PET Exam Date: November 2025",
+        "Pre Admit Card: November/ December 2025",
+        "Pre Exam Date: November/ December 2025",
+        "Pre Result: December 2025 / January 2026",
+        "Mains Admit Card: December 2025 / January 2026",
+        "Mains/ Exam Date: December 2025 / February 2026",
+        "Result Declared (Mains/ Single): January 2026",
+        "Interview Letter (Scale I, II, III): January 2026",
+        "Interview Date (Scale I, II, III): January/ February 2026",
+        "Provisionally Allotted Result: February/ March 2025"
+      ],
+      "application_fee": "General, OBC, EWS: ₹850/- | SC, ST, PH: ₹175/-",
+      "payment_mode": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card/Mobile Wallet",
+      "age_limits": {
+        "Office Assistant": "18-28 Years",
+        "Officer Scale-I": "18-30 Years",
+        "Officer Scale-II": "21-32 Years",
+        "Officer Scale-III": "21-40 Years",
+        "note": "Age Relaxation Extra As Per Rules Of IBPS RRB Recruitment 2025"
+      },
+      "total_posts": "13,217 Post",
+      "vacancy_details": [
+        {"post_name": "Office Assistant (Multipurpose)", "no_of_post": "7972", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale-I (Assistant Manager)", "no_of_post": "3907", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale-II (General Banking Officer)", "no_of_post": "854", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Information Technology Officer)", "no_of_post": "87", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Chartered Accountant)", "no_of_post": "69", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Law Officer)", "no_of_post": "48", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Treasury Manager)", "no_of_post": "16", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Marketing Officer)", "no_of_post": "15", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale II (Agriculture Officer)", "no_of_post": "50", "vacancy_link": "https://ibps.in/vacancy-details"},
+        {"post_name": "Officer Scale III (Senior Manager)", "no_of_post": "199", "vacancy_link": "https://ibps.in/vacancy-details"}
+      ],
+      "eligibility": [
+        {"post_name": "Office Assistant (Multipurpose)", "criteria": "Candidates must have completed their Graduation in any discipline from any recognized University/institute will be eligible for this post. Proficiency in local language as prescribed by the participating RRB. Desirable: Working knowledge of Computer."},
+        {"post_name": "Officer Scale-I (Assistant Manager)", "criteria": "Candidates must have completed their Graduation in any discipline from any recognized University/institute will be eligible for this post. Preference will be given to the candidates having degree in Agriculture, Horticulture, Forestry, Animal Husbandry, Veterinary Science, Agricultural Engineering, Pisciculture, Agricultural Marketing and Cooperation, Information Technology, Management, Law, Economics or Accountancy; Proficiency in local language as prescribed by the participating RRB. Desirable: working knowledge of Computer."},
+        {"post_name": "Officer Scale-II (General Banking Officer)", "criteria": "Candidates must have completed their Graduation in any discipline with minimum 50% marks from any recognized University/institute will be eligible for this post. Preference will be given to the candidates having degree in Banking, Finance, Marketing, Agriculture, Horticulture, Forestry, Animal Husbandry, Veterinary Science, Agricultural Engineering, Pisciculture, Agricultural Marketing and Cooperation, Information Technology, Management, Law, Economics and Accountancy. 2 years experience as an officer in a Bank or Financial Institution."},
+        {"post_name": "Officer Scale-II (CA)", "criteria": "Candidates must have passed CA Exam from ICAI India will be eligible for this post. 1 year experience as a Chartered Accountant."},
+        {"post_name": "Officer Scale-II (Law)", "criteria": "Candidates must having Degree from a recognized University in Law or its equivalent with a minimum of 50% marks in aggregate will be eligible for this post. 2 years experience as an advocate or should have worked as Law Officer in Banks or Financial Institutions for a period of not less than two years."},
+        {"post_name": "Officer Scale-II (Marketing)", "criteria": "Candidates having MBA Degree in marketing from a recognized University will be eligible for this post. 1 year experience in the relevant field."},
+        {"post_name": "Officer Scale-II (Treasury Manager)", "criteria": "Candidates having degree in CA or MBA Degree in Finance from a recognized University will be eligible for this post. 1 year experience in the relevant field."},
+        {"post_name": "Officer Scale-II (Agriculture)", "criteria": "Candidates having Graduation Degree in agriculture / Horticulture / dairy / animal / Veterinary Science / Engineering / Pisciculture from Recognized university / Institute with will be eligible for this post. 2 Years experience in the relevant field."},
+        {"post_name": "Officer Scale-II (IT)", "criteria": "Candidates must having Graduation Degree in Electronics / Communications / Computer science / Information Technology with Minimum 50% Marks from any recognized University / Institute will be eligible for this post. Desirable: Certificate in ASP, PHP, C++, Java, VB, VC, OCP etc. 1 year experience in the relevant field."},
+        {"post_name": "Officer Scale-III (Senior Manager)", "criteria": "Candidates having Bachelor’s degree in any discipline from a recognized University or its equivalent with a minimum of 50% marks in aggregate. Preference will be given to the candidates having Degree/ Diploma in Banking, Finance, Marketing, Agriculture, Horticulture, Forestry, Animal Husbandry, Veterinary Science, Agricultural Engineering, Pisciculture, Agricultural Marketing and Co-operation, Information Technology, Management, Law, Economics and Accountancy. Minimum 5 years’ experience as an Officer in a Bank or Financial Institutions."}
+      ],
+      "how_to_apply": "Interested candidates who wish to apply for the IBPS post can submit their application online before 21 September 2025. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of IBPS to complete the application process online. Make sure to complete the application before the deadline 21 September 2025. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । (Last Date, Age Limit, & Education Qualification)",
+      "selection_mode": [
+        "Prelims Written Examination (For All Posts)",
+        "Mains Written Exam (For Officer Scale-1 & Office Assistant)",
+        "Interview (For Officer Scale- I, II & III Only)",
+        "Document Verification & Medical Examination"
+      ],
+      "faq": [
+        {"question": "When will the online application for IBPS RRB 14th Recruitment 2025 Start?", "answer": "The online application for this recruitment has started from 01 September 2025."},
+        {"question": "What is the last date for online application for IBPS RRB 14th Online Form 2025?", "answer": "The last date for online application Form
